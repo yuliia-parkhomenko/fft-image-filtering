@@ -8,5 +8,7 @@
 - cameraman.png: тестове зображення
 
 ## Запуск
+```
 pip install numpy matplotlib pillow scikit-image
 python step1_load.py
+```
